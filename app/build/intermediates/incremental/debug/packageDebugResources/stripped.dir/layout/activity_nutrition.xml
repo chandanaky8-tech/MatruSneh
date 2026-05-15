@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#E8F5E9">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Header -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            app:cardCornerRadius="12dp"
+            app:cardBackgroundColor="#2E7D32"
+            app:cardElevation="6dp">
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="🥗 ಇಂದಿನ ಆಹಾರ ಪ್ರಮಾಣ\nToday's Nutrition Checklist"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF"
+                android:padding="16dp"
+                android:gravity="center"/>
+        </androidx.cardview.widget.CardView>
+
+        <!-- Checklist Card -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            app:cardCornerRadius="12dp"
+            app:cardBackgroundColor="#FFFFFF"
+            app:cardElevation="4dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="ಇಂದು ತಿಂದ ಆಹಾರ ಆಯ್ಕೆ ಮಾಡಿ / Select what you ate today:"
+                    android:textSize="14sp"
+                    android:textColor="#555555"
+                    android:layout_marginBottom="12dp"/>
+
+                <CheckBox
+                    android:id="@+id/cbRagi"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="🌾 ರಾಗಿ / Ragi (Finger Millet)"
+                    android:textSize="16sp"
+                    android:textColor="#2E7D32"
+                    android:paddingTop="8dp"
+                    android:paddingBottom="8dp"/>
+
+                <CheckBox
+                    android:id="@+id/cbGreens"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="🥬 ಸೊಪ್ಪು / Green Leafy Vegetables"
+                    android:textSize="16sp"
+                    android:textColor="#2E7D32"
+                    android:paddingTop="8dp"
+                    android:paddingBottom="8dp"/>
+
+                <CheckBox
+                    android:id="@+id/cbPulses"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="🫘 ಬೇಳೆ / Pulses &amp; Lentils"
+                    android:textSize="16sp"
+                    android:textColor="#2E7D32"
+                    android:paddingTop="8dp"
+                    android:paddingBottom="8dp"/>
+
+                <CheckBox
+                    android:id="@+id/cbMilk"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="🥛 ಹಾಲು / Milk or Dairy"
+                    android:textSize="16sp"
+                    android:textColor="#2E7D32"
+                    android:paddingTop="8dp"
+                    android:paddingBottom="8dp"/>
+
+                <CheckBox
+                    android:id="@+id/cbFruits"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="🍌 ಹಣ್ಣು / Fruits"
+                    android:textSize="16sp"
+                    android:textColor="#2E7D32"
+                    android:paddingTop="8dp"
+                    android:paddingBottom="8dp"/>
+
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- Water Slider -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            app:cardCornerRadius="12dp"
+            app:cardBackgroundColor="#FFFFFF"
+            app:cardElevation="4dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <TextView
+                    android:id="@+id/tvWaterLabel"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="💧 ನೀರು: 0 ಗ್ಲಾಸ್ (Water: 0 glasses)"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:textColor="#1565C0"
+                    android:layout_marginBottom="8dp"/>
+
+                <com.google.android.material.slider.Slider
+                    android:id="@+id/sliderWater"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:valueFrom="0"
+                    android:valueTo="10"
+                    android:stepSize="1"
+                    android:value="0"
+                    app:thumbColor="#1565C0"
+                    app:trackColorActive="#1565C0"/>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginTop="4dp">
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="0"
+                        android:textColor="#90A4AE"/>
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="10 ಗ್ಲಾಸ್ (glasses)"
+                        android:textColor="#90A4AE"/>
+                </LinearLayout>
+
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- Summary -->
+        <TextView
+            android:id="@+id/tvNutritionSummary"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:textSize="15sp"
+            android:textColor="#1B5E20"
+            android:gravity="center"
+            android:padding="8dp"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Save Button -->
+        <Button
+            android:id="@+id/btnSaveNutrition"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="✅ ಸೇವ್ ಮಾಡಿ / Save Today's Record"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:backgroundTint="#2E7D32"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Info Card -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="12dp"
+            app:cardBackgroundColor="#FFF8E1"
+            app:cardElevation="2dp">
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="ℹ️ ಗರ್ಭಾವಸ್ಥೆಯಲ್ಲಿ ಆಹಾರ ಸಲಹೆ:\n• ರಾಗಿ - ಕ್ಯಾಲ್ಸಿಯಂ ಮತ್ತು ಕಬ್ಬಿಣ ಸಮೃದ್ಧ\n• ಸೊಪ್ಪು - ಫೋಲಿಕ್ ಆಮ್ಲ ಮೂಲ\n• ಬೇಳೆ - ಪ್ರೋಟೀನ್ ಮೂಲ\n• ದಿನಕ್ಕೆ 8-10 ಗ್ಲಾಸ್ ನೀರು ಕುಡಿಯಿರಿ"
+                android:textSize="13sp"
+                android:textColor="#795548"
+                android:padding="16dp"
+                android:lineSpacingExtra="4dp"/>
+        </androidx.cardview.widget.CardView>
+
+    </LinearLayout>
+</ScrollView>

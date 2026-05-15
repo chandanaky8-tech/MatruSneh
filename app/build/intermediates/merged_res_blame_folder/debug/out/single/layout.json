@@ -1,0 +1,26 @@
+[
+    {
+        "merged": "com.matrusneh.app-mergeDebugResources-55:/layout/activity_nutrition.xml",
+        "source": "com.matrusneh.app-main-58:/layout/activity_nutrition.xml"
+    },
+    {
+        "merged": "com.matrusneh.app-mergeDebugResources-55:/layout/activity_kick_counter.xml",
+        "source": "com.matrusneh.app-main-58:/layout/activity_kick_counter.xml"
+    },
+    {
+        "merged": "com.matrusneh.app-mergeDebugResources-55:/layout/activity_checkup.xml",
+        "source": "com.matrusneh.app-main-58:/layout/activity_checkup.xml"
+    },
+    {
+        "merged": "com.matrusneh.app-mergeDebugResources-55:/layout/activity_danger_signs.xml",
+        "source": "com.matrusneh.app-main-58:/layout/activity_danger_signs.xml"
+    },
+    {
+        "merged": "com.matrusneh.app-mergeDebugResources-55:/layout/activity_main.xml",
+        "source": "com.matrusneh.app-main-58:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.matrusneh.app-mergeDebugResources-55:/layout/item_checkup.xml",
+        "source": "com.matrusneh.app-main-58:/layout/item_checkup.xml"
+    }
+]

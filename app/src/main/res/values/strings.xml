@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">ಮಾತೃಸ್ನೇಹ / Matru-Sneh</string>
+    <string name="kick_counter">ಒದೆತ ಎಣಿಕೆ / Kick Counter</string>
+    <string name="nutrition">ಆಹಾರ / Nutrition</string>
+    <string name="danger_signs">ಅಪಾಯ ಚಿಹ್ನೆ / Danger Signs</string>
+    <string name="checkup">ತಪಾಸಣೆ / Checkup</string>
+    <string name="save">ಸೇವ್ / Save</string>
+    <string name="cancel">ರದ್ದು / Cancel</string>
+    <string name="emergency_number">108</string>
+    <string name="health_helpline">104</string>
+</resources>
